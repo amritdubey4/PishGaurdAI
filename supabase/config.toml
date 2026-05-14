@@ -1,0 +1,4 @@
+project_id = "qoveajrfhalfahsnsluq"
+
+[functions.analyze-phishing]
+verify_jwt = false
